@@ -1,0 +1,439 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    line-height: 18px;
+    color: #515076;
+}
+
+ul {
+    padding-left: 0;
+    margin: 15px;
+}
+
+.village__title {
+    font-size: 70px;
+    max-width: 1110px;
+    width: 100%;
+    font-weight: 400;
+    line-height: 70px;
+    margin: 220px auto 110px auto;
+    text-align: center;
+    color: #515076;
+    position: relative;
+    z-index: 2;
+}
+
+.village__products-list {
+    width: 1110px;
+    height: 1191px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: space-between;
+    gap: 45px;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2;
+}
+
+.village {
+    position: relative;
+    width: 1110px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.village__dandelions-box {
+    position: absolute;
+    width: 790px;
+    height: 697px;
+    left: 20px;
+    top: 50px;
+    background-image: url('images/dandelions.png');
+    background-repeat: no-repeat;
+    background-position: -15px 40px;
+    background-size: contain;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.product-card {
+    background-color: rgba(247, 247, 255, 1);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04), 0 1px 8px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(255, 255, 255, 1);
+    backdrop-filter: blur(10px);
+    margin-right: 0;
+    box-sizing: border-box;
+    width: 340px;
+    height: 573px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card__category {
+    color: #A5A3B9;
+    padding-top: 30px;
+    font-display: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 24px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.product-card__description {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    width: 100%;
+    max-width: 243px;
+    font-size: 13px;
+    line-height: 18px;
+    margin: 0;
+    letter-spacing: 0%;
+    color: #515076;
+}
+
+.product-card__compound {
+    display: block;
+    margin-top: 15px
+}
+
+.product-card__ingredients-list {
+    margin-top: 5px;
+}
+
+.product-card__ingredient:not(:last-child) {
+    margin-bottom: 5px;
+}
+
+.product-card__price-block {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.product-card__price-label {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0%
+}
+
+.product-card__price-value {
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 24px;
+    letter-spacing: 0%;
+    margin-left: auto;
+    text-align: right;
+    color: #515076;
+}
+
+.product-card__title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 27px;
+    margin: 5px 0;
+}
+
+.product-card__compound-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 18px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    display: block;
+    color: #515076;
+}
+
+.village__header {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+    z-index: 10;
+}
+
+.village__header button {
+    background-color: #3466;
+    color: #000000;
+    padding: 5px 10px;
+    width: 337px;
+    border: 1px solid #2980b9;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 17px;
+    margin-left: -167px;
+}
+
+.village__header button:hover {
+    background-color: #2980b9;
+}
+
+.footer {
+    margin-top: 100px;
+    padding: 50px 0 30px;
+    background-color: #3a3a3a;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer__container {
+    max-width: 1110px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer__logo {
+    margin: 0 0 12px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.footer__slogan {
+    margin: 0 0 18px 0;
+    font-size: 13px;
+    color: #e0e0e0;
+}
+
+.footer__socials {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.footer__social-link {
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    transition: opacity 0.2s;
+}
+
+.footer__social-link:hover {
+    opacity: 0.7;
+}
+
+.footer__form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer__form-title {
+    margin-bottom: 14px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+.footer__input-group {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 6px 14px;
+    width: 360px;
+    box-sizing: border-box;
+}
+
+.footer__input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #3a3a3a;
+    outline: none;
+    padding: 6px 8px 6px 0;
+}
+
+.footer__input::placeholder {
+    color: #9e9e9e;
+}
+
+.footer__divider {
+    width: 1px;
+    height: 20px;
+    background-color: #d9d9d9;
+    margin: 0 12px;
+}
+
+.footer__submit-btn {
+    border: none;
+    background: transparent;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #000000;
+    cursor: pointer;
+    padding: 6px 4px;
+    white-space: nowrap;
+}
+
+.footer__submit-btn:hover {
+    opacity: 0.65;
+}
+
+.footer__nav-title {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.footer__nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer__nav-list a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #e0e0e0;
+    transition: color 0.2s;
+}
+
+.footer__nav-list a:hover {
+    color: #ffffff;
+}
+
+.footer__bottom {
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer__line {
+    width: 48px;
+    height: 1px;
+    background-color: #8c8c8c;
+    margin-bottom: 14px;
+}
+
+.footer__copyright {
+    margin: 0;
+    font-size: 12px;
+    color: #cccccc;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 100;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 360px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    z-index: 101;
+    box-sizing: border-box;
+}
+
+.modal-showed {
+    display: block;
+}
+
+.modal__close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 26px;
+    line-height: 1;
+    color: #a5a3b9;
+    cursor: pointer;
+}
+
+.modal__close-btn:hover {
+    color: #515076;
+}
+
+.modal h2 {
+    margin: 0 0 20px 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #515076;
+    text-align: center;
+}
+
+#register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#register-form label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #515076;
+    margin-top: 4px;
+}
+
+#register-form input {
+    padding: 9px 12px;
+    border: 1px solid #a5a3b9;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #515076;
+    outline: none;
+}
+
+#register-form input:focus {
+    border-color: #2980b9;
+}
+
+#register-form button[type="submit"] {
+    margin-top: 16px;
+    padding: 10px;
+    background-color: #2980b9;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#register-form button[type="submit"]:hover {
+    background-color: #1f6391;
+}
